@@ -44,11 +44,9 @@ When using custom fonts with different weights and styles, follow this conventio
 Examples are as follows:
 
 <center><strong>Century Schoolbook&emsp;Bold&emsp;Italic</strong></center>
-
-
+<br><br>
 <center><strong>Segoe UI&emsp;Light</strong></center>
-
-
+<br><br>
 <center><strong>Gotham&emsp;Heavy&emsp;Italic</strong></center>
 
 
