@@ -21,6 +21,7 @@ This project used:
 * [Red Hat Display](https://www.redhat.com/en/about/brand/standards/typography) for the typeface since 6.0
 * [Font Awesome](https://fontawesome.com/) for the icons
 * royalty-free wallpapers from [Unsplash](https://unsplash.com/)
+* [RainRGB](https://forum.rainmeter.net/viewtopic.php?t=6215) for easy color picking
 
 ---
 
