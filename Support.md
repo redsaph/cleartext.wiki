@@ -100,7 +100,7 @@ The built-in update checker contacts the Update Service every once in a while to
 
 This badge checks the availability of the Update Service. If it is down, please notify redsaph.
 
-<img alt="Update Service" src="https://img.shields.io/website?label=Update%20Service&style=for-the-badge&url=http%3A%2F%2Fjanvelasco.com%2Fupdates%2Fcleartext%2Fversion.ini">
+<img alt="Update Service" src="https://img.shields.io/website?down_message=Offline&label=Update%20Service&style=for-the-badge&up_message=Online&url=http%3A%2F%2Fjanvelasco.com%2Fupdates%2Fcleartext%2Fversion.ini">
 
 ## VLC and Rainmeter
 A special plugin is required for VLC and Rainmeter skins, such as Cleartext, to communicate. It is not included in the skin installer in order to reduce file size. The plugin is [available here](https://code.google.com/archive/p/vlc-libcad/). Installation procedures are found [here in this page](https://code.google.com/archive/p/vlc-libcad/wikis/Installation.wiki). The plugin does not support VLC with versions higher than 2.2.
