@@ -96,7 +96,11 @@ After installing the Companion plugin for your browser, open the Settings panel 
 If you're having problems with the Firefox version of the WebNowPlaying Companion and Rainmeter, [check out instructions to fix here](https://github.com/tjhrulz/WebNowPlaying-FirefoxExtension/issues/1).
 
 ## Using the built-in update checker
-The built-in update checker tells you the current version installed on your computer. This is available inside the Settings panel. The description next to the Updates text, for example <strong>New 3.2 update available</strong>, can be clicked and will lead you to the skin's DeviantART page. There are also update indicators built-in inside Cleartext and Cleartext Pure.
+The built-in update checker runs every once in a while to check for latest versions of Cleartext. This is available inside the Settings panel. The Updates portion of the Settings panel, which shows for example <strong>New 3.2 update available</strong>, can be clicked and will lead you to the latest release here in Github. There are also update indicators built-in inside Cleartext and Cleartext Pure.
+
+This badge checks the availability of the update service. If it is down, please notify redsaph.
+
+<img alt="Update Service" src="https://img.shields.io/website?label=Update%20Service&style=for-the-badge&url=http%3A%2F%2Fjanvelasco.com%2Fupdates%2Fcleartext%2Fversion.ini">
 
 ## VLC and Rainmeter
 A special plugin is required for VLC and Rainmeter skins, such as Cleartext, to communicate. It is not included in the skin installer in order to reduce file size. The plugin is [available here](https://code.google.com/archive/p/vlc-libcad/). Installation procedures are found [here in this page](https://code.google.com/archive/p/vlc-libcad/wikis/Installation.wiki). The plugin does not support VLC with versions higher than 2.2.
