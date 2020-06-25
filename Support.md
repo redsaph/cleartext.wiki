@@ -95,10 +95,10 @@ After installing the Companion plugin for your browser, open the Settings panel 
 
 If you're having problems with the Firefox version of the WebNowPlaying Companion and Rainmeter, [check out instructions to fix here](https://github.com/tjhrulz/WebNowPlaying-FirefoxExtension/issues/1).
 
-## Using the built-in update checker
-The built-in update checker runs every once in a while to check for latest versions of Cleartext. This is available inside the Settings panel. The Updates portion of the Settings panel, which shows for example <strong>New 3.2 update available</strong>, can be clicked and will lead you to the latest release here in Github. There are also update indicators built-in inside Cleartext and Cleartext Pure.
+## Using the built-in update checker with the Update Service
+The built-in update checker contacts the Update Service every once in a while to check for latest versions of Cleartext. This is available inside the Settings panel. The Updates portion of the Settings panel, which shows for example <strong>New 3.2 update available</strong>, can be clicked and will lead you to the latest release here in Github. There are also update indicators built-in inside Cleartext and Cleartext Pure.
 
-This badge checks the availability of the update service. If it is down, please notify redsaph.
+This badge checks the availability of the Update Service. If it is down, please notify redsaph.
 
 <img alt="Update Service" src="https://img.shields.io/website?label=Update%20Service&style=for-the-badge&url=http%3A%2F%2Fjanvelasco.com%2Fupdates%2Fcleartext%2Fversion.ini">
 
