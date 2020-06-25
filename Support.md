@@ -67,7 +67,8 @@ The unit used to input should be in pixels.
 It is labeled so, because it indicates the current width of Cleartext. When you're resizing Cleartext, you're actually setting its width. Everything else &mdash; element placement, Cleartext's height &mdash; is determined by this set width. The default width of Cleartext is determined by size of your monitor, multiplied by some percentage of it.<br><br>If ever you want to go back to the original size used, click on the <strong>Reset</strong> button."
 
 ## Spotify and Rainmeter
-xxx
+Cleartext supports displaying information with Spotify in two ways: using the NowPlaying plugin and with WebNowPlaying.
+The NowPlaying plugin offers basic title and artist information, perfect for Cleartext Pure. For more detailed information about the track, it is recommended to use WebNowPlaying and Spicetify together. [An instruction guide by marcopixel can be found here.](https://github.com/marcopixel/Monstercat-Visualizer/wiki/WebNowPlaying-Spotify)
 
 ## Stopping the scrolling mechanism
 To enable or disable scrolling, open the Settings panel. Press the <strong>Toggle Scroll</strong>  button. Choose <strong>Disable</strong> to stop it, and click <strong>Done</strong> when you're finished.
