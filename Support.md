@@ -18,7 +18,7 @@ Frequently asked questions
   - [Spotify and Rainmeter](#spotify-and-rainmeter)
   - [Stopping the scrolling mechanism](#stopping-the-scrolling-mechanism)
   - [WebNowPlaying and Cleartext](#webnowplaying-and-cleartext)
-  - [Using the built-in update checker](#using-the-built-in-update-checker)
+  - [Using the built-in update checker with the Update Service](#using-the-built-in-update-checker-with-the-update-service)
   - [VLC and Rainmeter](#vlc-and-rainmeter)
 
 ---
